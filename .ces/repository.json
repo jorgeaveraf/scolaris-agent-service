@@ -1,0 +1,22 @@
+{
+  "bootstrap": "HEALTHY",
+  "enabled_at": 1797626509,
+  "id": "97e11bec-992c-4ae2-8389-4fa8b1898010",
+  "ledger_schema": 1,
+  "schema": 1,
+  "trust": "GENERATED",
+  "evidence": [
+    "README.md",
+    "AGENTS.md",
+    "Makefile",
+    "docker-compose.yml",
+    "agent-service/tests/test_chat_history_evaluation.py",
+    "agent-service/tests/test_citation_behavior.py",
+    "agent-service/tests/test_continuity.py",
+    "agent-service/tests/test_conversation_identity.py",
+    "agent-service/tests/test_conversational_reply.py",
+    "agent-service/tests/test_deployment_policy_and_passages.py"
+  ],
+  "reviewed_at": "2026-12-18",
+  "reviewed_commit": "c7f350e02a2a693c6d8791ba35d5051d807ca7ce"
+}
